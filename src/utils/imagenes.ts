@@ -1,4 +1,6 @@
-const imagenesLocales: Record<string, any> = {
+import { ImageSourcePropType } from 'react-native';
+
+const imagenesLocales: Record<string, ImageSourcePropType> = {
   'cascos.jpg': require('../../assets/imgProductos/cascos.jpg'),
   'FIFA18.jpg': require('../../assets/imgProductos/FIFA18.jpg'),
   'fortnite.jpg': require('../../assets/imgProductos/fortnite.jpg'),
@@ -13,6 +15,6 @@ const imagenesLocales: Record<string, any> = {
   'tecladoApex.webp': require('../../assets/imgProductos/tecladoApex.webp'),
 };
 
-export const obtenerImagen = (nombreImagen: string) => {
+export const obtenerImagen = (nombreImagen: string): ImageSourcePropType => {
   return imagenesLocales[nombreImagen] || require('../../assets/favicon.png');
 };
